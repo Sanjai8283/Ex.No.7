@@ -495,7 +495,7 @@ Pace: [exercise] Take a 10-minute walk or do some stretches.
 
 ---
 
-## OUTPUT*
+## OUTPUT
 
 Prompt given to the LLM: "Design a personal productivity assistant that can help manage daily tasks, schedule reminders, suggest wellness tips, and answer general queries. The assistant should interact using natural language and be adaptable to the user's changing preferences over time."
 
